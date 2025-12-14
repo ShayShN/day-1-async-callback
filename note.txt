@@ -1,0 +1,2 @@
+Hello from async writeFile
+New line added
